@@ -454,13 +454,7 @@ function App() {
               <p>3rd Year Undergraduate</p>
             </div>
 
-            <div className="education-item">
-              <span className="education-label">SCHOOL</span>
-
-              <h3>Don Pedrick College, Horana</h3>
-
-              <p>School Education</p>
-            </div>
+            
           </motion.div>
           </section>
         </motion.div>
@@ -619,7 +613,7 @@ function App() {
       </main>
 
       <footer>
-        <p>© 2026 Tharindi Anuththara. Built with React.</p>
+        <p>© 2026 Tharindi Anuththara</p>
 
         <p className="footer-code">&lt;/&gt; Software Engineering</p>
       </footer>
