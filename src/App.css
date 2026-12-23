@@ -66,8 +66,7 @@
 }
 
 .section.container {
-  padding-top: 72px;
-  padding-bottom: 72px;
+  padding: 72px 24px;
 }
 
 .section > .container,
@@ -132,7 +131,9 @@
   vertical-align: middle;
 }
 
-/*NAVBAR*/
+/* =========================
+   NAVBAR
+========================= */
 
 .navbar {
   position: fixed;
@@ -858,6 +859,32 @@ a:focus-visible {
 
   .navbar-inner {
     padding: 0 16px;
+    gap: 8px;
+  }
+
+  .logo {
+    font-size: 15px;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .logo span:last-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .navbar-actions {
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .theme-toggle {
+    padding: 6px 10px;
+  }
+
+  .theme-toggle span {
+    display: none;
   }
 
   .container,
@@ -870,8 +897,7 @@ a:focus-visible {
   }
 
   .section.container {
-    padding-top: 56px;
-    padding-bottom: 56px;
+    padding: 56px 20px;
   }
 
   .section-heading {
