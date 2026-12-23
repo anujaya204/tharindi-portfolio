@@ -325,8 +325,7 @@ function App() {
               communicate, collaborate, and manage responsibility within a team.
             </p>
             <p>
-              I'm currently focused on strengthening my foundation across the full development lifecycle, and I'm
-              looking for opportunities where I can apply what I've learned, contribute meaningfully to real projects,
+              I'm looking for opportunities where I can apply what I've learned, contribute meaningfully to real projects,
               and keep growing as an engineer.
             </p>
           </div>
