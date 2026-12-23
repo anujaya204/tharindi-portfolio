@@ -9,10 +9,9 @@ html {
 }
 
 body {
-  font-family: Inter, "Segoe UI", Arial, sans-serif;
-  background: #080b14;
-  color: #e8eaf0;
+  font-family: "Google Sans Flex", "Google Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 
 a {
@@ -20,7 +19,13 @@ a {
   text-decoration: none;
 }
 
-button,
-a {
-  transition: all 0.25s ease;
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
